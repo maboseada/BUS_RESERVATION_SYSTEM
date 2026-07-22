@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1733912770 source:d:\tasks c programming\333\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	<time.h>
+
